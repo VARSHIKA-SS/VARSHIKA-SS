@@ -1,8 +1,9 @@
- <div align="center">
+```html
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:41416E,100:BB9AF7&height=210&section=header&text=Varshika%20S%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Creative%20Mind%20%7C%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:241044,50:6C3BCE,100:C084FC&height=210&section=header&text=Varshika%20S%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Creative%20Mind%20%7C%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1500&color=BB9AF7&center=true&vCenter=true&width=600&lines=I+dream.+I+design.+I+build.;Learning+by+building+real+applications.;Java+%7C+Problem+Solving+%7C+Data;Creating+something+meaningful+with+code." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1500&color=C084FC&center=true&vCenter=true&width=650&lines=I+dream.+I+design.+I+build.;Learning+by+building+real+applications.;Java+%7C+Problem+Solving+%7C+Data+Analytics;Creating+something+meaningful+with+code." alt="Typing SVG"/>
 
 </div>
 
@@ -10,32 +11,35 @@
 
 <div align="center">
 
-### ✨ A Little About Me
+## A Little About Me
 
 </div>
 
 🎓 **B.E. Computer Science & Engineering | Class of 2027**
 
-I'm Varshika, an aspiring software engineer, creative thinker, and someone who loves turning ideas into something real.
+I'm Varshika, an aspiring software engineer, creative thinker, and someone who enjoys turning ideas into something real.
 
-I enjoy exploring technology, understanding how things work behind the scenes, and building practical applications that solve meaningful problems.
+I love exploring technology, understanding how things work behind the scenes, and building practical applications that solve meaningful problems.
 
-- 💻 Passionate about software development and problem-solving
+- 💻 Interested in software development and problem-solving
 - ☕ Strengthening my Java, OOP, and DSA foundations
-- 🏗️ Learning through building real-world projects
-- 📊 Exploring data analytics and intelligent applications
-- 🎨 Creative by nature, curious by mindset, and always ready to experiment
-- 🚀 Dreaming beyond code — creating products, solving problems, and building something of my own
+- 🏗️ Learning through building practical applications
+- 📊 Exploring data analytics and business intelligence
+- 🎨 Creative by nature, curious by mindset, and open to experimentation
+- 🚀 Aspiring to create meaningful products and build something of my own
 
 ---
 
 <div align="center">
 
-### 🛠️ Technologies I Work With
+## 🛠️ Technologies & Tools
 
 <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,js,git,github,vscode&theme=dark" />
 
-<sub>Also exploring data analysis and visualization with Power BI.</sub>
+<br/>
+
+<img src="https://img.shields.io/badge/Data%20Analysis-Python%20%7C%20Pandas-C084FC?style=flat-square"/>
+<img src="https://img.shields.io/badge/Visualization-Power%20BI-9D70E8?style=flat-square"/>
 
 </div>
 
@@ -43,39 +47,45 @@ I enjoy exploring technology, understanding how things work behind the scenes, a
 
 <div align="center">
 
-### 🚀 My Projects
+## 🚀 Projects I'm Building
 
 </div>
 
 <details>
-<summary><b>📊 FYNOVA — Retail Data Intelligence</b></summary>
+<summary><b>💜 FYNOVA — Retail Data Intelligence</b></summary>
 
 <br/>
 
-A retail analytics project focused on transforming raw transaction data into meaningful business insights.
+A retail analytics project that transforms raw transaction data into structured information and meaningful business insights.
 
-- Large-scale data cleaning and preprocessing
+**What I'm working on:**
+
+- Large-scale transaction data cleaning and preprocessing
 - Retail sales and transaction analysis
 - Monthly revenue and business performance insights
 - Database-driven analytics workflows
+- Data quality and analytical reporting
 
-**Tech:** Python · Pandas · MySQL · Data Analysis
+**Technologies:** Python · Pandas · MySQL · Data Analysis
 
 </details>
 
 <details>
-<summary><b>🔗 FLOWBRIDGE — Integration Reliability & Workflow Intelligence</b></summary>
+<summary><b>💜 FLOWBRIDGE — Integration Reliability & Workflow Intelligence</b></summary>
 
 <br/>
 
-A software product concept focused on making business integrations more reliable, understandable, and intelligent.
+An evolving software product concept focused on making business integrations more reliable, understandable, and intelligent.
 
-- Integration failure tracking
-- Workflow reliability and error handling
+**Core ideas:**
+
+- Integration failure tracking and error handling
+- Workflow reliability and recovery
 - Institutional memory for recurring issues
-- Exploring preventive intelligence and automation
+- Preventive intelligence and automation
+- Improving the visibility of integration health
 
-**Tech:** Java · Spring Boot · MySQL
+**Technologies:** Java · Spring Boot · MySQL
 
 </details>
 
@@ -83,7 +93,7 @@ A software product concept focused on making business integrations more reliable
 
 <div align="center">
 
-### 🧠 My Engineering Philosophy
+## 🧠 My Engineering Philosophy
 
 </div>
 
@@ -92,30 +102,32 @@ A software product concept focused on making business integrations more reliable
 - Learn the WHY, not just the HOW.
 - Build to understand. Experiment to improve.
 - Turn ideas into practical solutions.
+- Value consistency, responsibility, and integrity.
 - Keep growing, even when the journey feels difficult.
 
 ---
 
 <div align="center">
 
-### 📫 Find Me Around the Web
+## 📫 Find Me Around the Web
 
 <a href="https://github.com/VARSHIKA-SS">
-<img src="https://img.shields.io/badge/GitHub-My%20Projects-292943?style=for-the-badge&logo=github&logoColor=BB9AF7"/>
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Projects-6C3BCE?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 <a href="https://www.linkedin.com/in/varshika-sudalai-murthy-shenbagavel-84533b2a4">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-292943?style=for-the-badge&logo=linkedin&logoColor=BB9AF7"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
 </a>
 
 <br/><br/>
 
-### 🌌
+### :)
 
-**Curious mind. Creative ideas. Practical solutions.**
+**Curious Mind. Creative Ideas. Practical Solutions.**
 
 *Building my future, one project at a time.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,50:41416E,100:1A1B27&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:6C3BCE,100:241044&height=130&section=footer" width="100%"/>
 
 </div>
+```
