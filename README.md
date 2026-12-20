@@ -10,7 +10,7 @@
 
 <div align="center">
 
-## 💜 A Little About Me
+## A Little About Me
 
 </div>
 
@@ -51,7 +51,7 @@ I love exploring technology, understanding how things work behind the scenes, an
 </div>
 
 <details>
-<summary><b>💜 FYNOVA — Retail Data Intelligence</b></summary>
+<summary><b> FYNOVA — Retail Data Intelligence</b></summary>
 
 <br/>
 
@@ -70,7 +70,7 @@ A retail analytics project that transforms raw transaction data into structured 
 </details>
 
 <details>
-<summary><b>💜 FLOWBRIDGE — Integration Reliability & Workflow Intelligence</b></summary>
+<summary><b> FLOWBRIDGE — Integration Reliability & Workflow Intelligence</b></summary>
 
 <br/>
 
