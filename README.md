@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:241044,50:6C3BCE,100:C084FC&height=210&section=header&text=Varshika%20S%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Creative%20Mind%20%7C%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=17" width="100%"/>
@@ -11,7 +10,7 @@
 
 <div align="center">
 
-## A Little About Me
+## 💜 A Little About Me
 
 </div>
 
@@ -121,7 +120,7 @@ An evolving software product concept focused on making business integrations mor
 
 <br/><br/>
 
-### :)
+### 💜
 
 **Curious Mind. Creative Ideas. Practical Solutions.**
 
@@ -130,4 +129,3 @@ An evolving software product concept focused on making business integrations mor
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:6C3BCE,100:241044&height=130&section=footer" width="100%"/>
 
 </div>
-```
